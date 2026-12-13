@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/fckfavor/.github/main/profile/ffdev-tun-icon.png" width="112" alt="FF.Dev Tun logo" />
+
 # FF.Dev
 
 ### Self-hosted infrastructure, without the SaaS bill.
