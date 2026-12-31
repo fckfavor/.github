@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/fckfavor/.github/main/profile/ffdev-logo.jpg" width="112" alt="FF.Dev logo" />
+<img src="https://raw.githubusercontent.com/fckfavor/.github/main/profile/ffdev-logo.png" width="112" alt="FF.Dev logo" />
 
 # FF.Dev
 
