@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/fckfavor/.github/main/profile/ffdev-tun-icon.png" width="112" alt="FF.Dev Tun logo" />
+<img src="https://raw.githubusercontent.com/fckfavor/.github/main/profile/ffdev-logo.jpg" width="112" alt="FF.Dev logo" />
 
 # FF.Dev
 
