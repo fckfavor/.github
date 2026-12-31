@@ -53,7 +53,7 @@ same instinct.
 | 🤖 **AI, on your terms** | BYOK mobile AI client — your keys, any provider; self-hosted Claude/OpenAI-compatible API gateway |
 | 🏠 **Systems & infrastructure** | License panels, production/stock/finance dashboards, automation bots |
 | 📡 **Router & modem tooling** | OpenWrt CPE research — unlock, admin access, Xray integration, long-term archives |
-| 📈 **Trading experiments** | Market-data tooling, bots, and agents built for my own desks |
+| 📈 **Trading & security** | Private trading bots, market-data agents, and autonomous bug-hunting research (ZeroHunt) |
 
 ---
 
